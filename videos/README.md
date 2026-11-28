@@ -1,6 +1,6 @@
 # Engineering videos: choose the question you need answered
 
-The video links below were confirmed in the public channel catalogue on November 9, 2026. Video results describe their recorded run; consult the current documentation for your client version.
+The engineering video catalogue was reviewed on November 9, 2026. The migration readiness overview was updated to the branded edition on November 27, 2026. Video results describe their recorded run; consult the current documentation for your client version.
 
 ## Start here
 
@@ -20,7 +20,7 @@ The recent demonstration uses a Podman container target. It does not show target
 | Vulnerability checks | [Find CVEs, review patches, verify fixes](https://www.youtube.com/watch?v=k8t07OSbmn8) | [Current documentation](https://docs.vrtmv.com/) |
 | Operator-controlled execution | [Run a reviewed Linux rebuild plan](https://www.youtube.com/watch?v=Lo-ry3fKyRE) | [Acceptance checklist](../checklists/migration-acceptance.md) |
 | Signed evidence | [What migration reports prove](https://www.youtube.com/watch?v=0uwder9Jthg) | [Verification guide](../guides/verify-a-linux-rebuild.md) |
-| Coverage | [Tested, limited, and unrun OS pairs](https://www.youtube.com/watch?v=R3N7ISz-fu4) | [Current supported paths](https://vrtmv.com/supported) |
+| Migration readiness | [Check Your Linux Migration Readiness Before You Move](https://www.youtube.com/watch?v=_tzO75pOrlg) | [Current supported paths](https://vrtmv.com/supported) |
 | VMware-exit context | [Plan the Linux workload](https://www.youtube.com/watch?v=Mdw-klhg9Ts) | [Repository welcome page](../README.md) |
 | Product boundaries | [Scope and limits](https://www.youtube.com/watch?v=eLxT6cyxjK8) | [Verification guide](../guides/verify-a-linux-rebuild.md) |
 
